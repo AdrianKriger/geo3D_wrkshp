@@ -17,6 +17,7 @@ dependencies:
 - scipy
 - shapely
 - ghp-import
+- networkx
 - trimesh               #- OBJ creation
 - pip
 - pip:
