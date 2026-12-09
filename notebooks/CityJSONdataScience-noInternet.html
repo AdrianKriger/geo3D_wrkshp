@@ -414,6 +414,8 @@ document.write(`
 </li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#interactive-visualization">3. Interactive Visualization</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#even-further-examples-of-spatial-data-science-access-to-green-space">4. Even further examples of Spatial Data Science <em>(access to green space)</em>:</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#i-green-space-per-capita">4. i) Green Space per Capita</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ii-green-space-accessibility">4. ii) Green Space Accessibility</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#road-network-graph">Road Network Graph</a></li>
 </ul>
 </li>
@@ -460,10 +462,10 @@ b)  quantify <strong>Building Volume per Capita</strong></p>
 </div></blockquote>
 <p><strong>4. even further applications of Spatial Data Science</strong></p>
 <blockquote>
-<div><p><strong>i.</strong>  calculate <strong>Green-space accessibility score</strong></p>
-<p><strong>ii.</strong> map the accessibility index to each home, to illustrate accessibility with an interactive visualization.</p>
+<div><p><strong>i.</strong> The <a class="reference external" href="https://unhabitat.org/sites/default/files/download-manager-files/Discussion%20Paper%20-%20Developing%20Public%20Space%20and%20Land%20Values%20in%20Cities%20and%20Neighbourhoods.pdf"><strong>World Health Organisation (WHO) Green Space per Capita</strong></a> metric<br />
+<strong>ii.</strong>  calculate a more advanced <strong>Green Space accessibility score</strong> and illustrate accessibility with an interactive visualization.</p>
 </div></blockquote>
-<p><strong>4.</strong> propose several <strong>Geography and Sustainable Development Education <em>conversation starters</em></strong> for Secondary and Tertiary level students.</p>
+<p><strong>5.</strong> propose several <strong>Geography and Sustainable Development Education <em>conversation starters</em></strong> for Secondary and Tertiary level students.</p>
 </div></blockquote>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -2674,9 +2676,13 @@ We add features to our home-baked visualization; <em>namely: roads and parks. We
 <p><strong>E2SFCA</strong> is the work of <a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/19576837/"><strong>(Luo &amp; Qi, 2009)</strong></a> and accounts for <em><strong>supply, demand, and incorporates distance-decay effects</strong></em>, allowing accessibility to reflect not only whether green space is within a catchment (proximity), but also <strong>how accessibility changes with distance</strong>.</p>
 <p>The result is a more <strong>nuanced local indicator</strong> of access to public green space: not simply <em>how close is the nearest park?</em>, but <em>how much accessible green space is available to the people who live here?</em></p>
 </div>
-<p>We can therefore calculate indicators such as:</p>
+<div class="alert alert-block alert-success"><b>Before we calculate that advanced E2SFCA metric</b> 
 <ul class="simple">
-<li><p>Green-space <strong>accessibility score</strong> using <strong>E2SFCA</strong></p></li>
+<li><p>we calculate the <a class="reference external" href="https://unhabitat.org/sites/default/files/download-manager-files/Discussion%20Paper%20-%20Developing%20Public%20Space%20and%20Land%20Values%20in%20Cities%20and%20Neighbourhoods.pdf"><strong>WHO Green Space per Capita</strong></a> (<span class="math notranslate nohighlight">\(\text{m}^2\)</span>/person) - comparing total public green space area against the estimated population and benchmarks such as the <strong>WHO</strong> minimum (9 <span class="math notranslate nohighlight">\(\text{m}^2\)</span>/person). </div></p></li>
+</ul>
+<p>And then:</p>
+<ul class="simple">
+<li><p>Green space <strong>accessibility score</strong> using <strong>E2SFCA</strong></p></li>
 <li><p>Spatial <strong>inequality in access</strong> - identifying areas where demand for green space is high relative to available supply.</p></li>
 </ul>
 <div class="cell docutils container">
@@ -3305,6 +3311,31 @@ Datum: World Geodetic System 1984 ensemble
 <p>2 rows × 62 columns</p>
 </div></div></div>
 </div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#- calculate the area of each green space</span>
+<span class="n">gdf_green_spaces</span><span class="p">[</span><span class="s1">&#39;area_m2&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">gdf_green_spaces</span><span class="p">[</span><span class="s1">&#39;geometry&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">geom</span><span class="p">:</span> <span class="n">geom</span><span class="o">.</span><span class="n">area</span> <span class="k">if</span> <span class="n">geom</span> <span class="k">else</span> <span class="mf">0.0</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="i-green-space-per-capita">
+<h2>4. i) Green Space per Capita<a class="headerlink" href="#i-green-space-per-capita" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#- 4. a) Tier 3 Local Indicator: Green Space per Capita (m²/person)</span>
+<span class="n">total_green_area_m2</span> <span class="o">=</span> <span class="n">gdf_green_spaces</span><span class="p">[</span><span class="s1">&#39;area_m2&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">green_space_per_capita</span> <span class="o">=</span> <span class="nb">round</span><span class="p">(</span><span class="n">total_green_area_m2</span> <span class="o">/</span> <span class="n">est_pop</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="k">if</span> <span class="n">est_pop</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="mi">0</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Total public green space in </span><span class="si">{</span><span class="n">jparams</span><span class="p">[</span><span class="s1">&#39;FocusArea&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">total_green_area_m2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2"> m²&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\033</span><span class="s2">[1mGreen Space per Capita</span><span class="se">\033</span><span class="s2">[0m in </span><span class="si">{</span><span class="n">jparams</span><span class="p">[</span><span class="s1">&#39;FocusArea&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">green_space_per_capita</span><span class="si">}</span><span class="s2"> m²/person (WHO minimum: 9 m²/person)&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="ii-green-space-accessibility">
+<h2>4. ii) Green Space Accessibility<a class="headerlink" href="#ii-green-space-accessibility" title="Link to this heading">#</a></h2>
 <div class="alert alert-block alert-success"><b>Spatial Accessibility Index ($A_i$) — E2SFCA</b></div>
 <p>We use the Enhanced Two-Step Floating Catchment Area method to measure green space accessibility per building.</p>
 <p><strong>Step 1: Park Capacity-to-Demand Ratio (<span class="math notranslate nohighlight">\(R_j\)</span>)</strong>
@@ -3325,14 +3356,7 @@ $<span class="math notranslate nohighlight">\(A_i = \sum_{j \in \{d_{ij} \le d_0
 </div>
 </div>
 </div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#- calculate the area of each green space</span>
-<span class="n">gdf_green_spaces</span><span class="p">[</span><span class="s1">&#39;area_m2&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">gdf_green_spaces</span><span class="p">[</span><span class="s1">&#39;geometry&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">geom</span><span class="p">:</span> <span class="n">geom</span><span class="o">.</span><span class="n">area</span> <span class="k">if</span> <span class="n">geom</span> <span class="k">else</span> <span class="mf">0.0</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
+</section>
 <section id="road-network-graph">
 <h2>Road Network Graph<a class="headerlink" href="#road-network-graph" title="Link to this heading">#</a></h2>
 <p>Simple proximity analysis employ <strong>straight-line (Euclidean) distances</strong> to understand access. This measure significantly <strong>overestimates accessibility</strong> by ignoring real-world urban barriers, street topography, and pedestrian pathways.</p>
@@ -3576,7 +3600,18 @@ Datum: World Geodetic System 1984 ensemble
 </div>
 </div>
 </div>
-<iframe src="../_static/interactiveAltRecAccess.html" width="100%" height="600" frameborder="0"></iframe><div class="alert alert-block alert-danger"><b>Warning!</b>
+<iframe src="../_static/interactiveAltRecAccess.html" width="100%" height="600" frameborder="0"></iframe><div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#- Share of population with network access within cutoff (green_acc_score &gt; 0)</span>
+<span class="n">pop_with_access</span> <span class="o">=</span> <span class="n">gdf_blds</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">gdf_blds</span><span class="p">[</span><span class="s1">&#39;green_acc_score&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">&#39;pop&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">pct_pop_access</span> <span class="o">=</span> <span class="nb">round</span><span class="p">((</span><span class="n">pop_with_access</span> <span class="o">/</span> <span class="n">gdf_blds</span><span class="p">[</span><span class="s1">&#39;pop&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">*</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\033</span><span class="s2">[1mPopulation within </span><span class="si">{</span><span class="n">cutoff</span><span class="si">}</span><span class="s2">m walkable green space</span><span class="se">\033</span><span class="s2">[0m: </span><span class="si">{</span><span class="n">pct_pop_access</span><span class="si">}</span><span class="s2">%&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="alert alert-block alert-danger"><b>Warning!</b>
 <p>This analysis is <strong>constrained to the modelled area</strong> and therefore does not represent the full accessibility context of the surrounding community.</p>
 <p>A more representative analysis would <strong>extend the study area beyond its boundary</strong> to include a buffer and <strong>a portion of neighbouring communities</strong>, allowing people and green spaces outside the immediate modelled area to contribute to the accessibility calculation.</p>
 <blockquote>
@@ -3694,6 +3729,8 @@ Datum: World Geodetic System 1984 ensemble
 </li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#interactive-visualization">3. Interactive Visualization</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#even-further-examples-of-spatial-data-science-access-to-green-space">4. Even further examples of Spatial Data Science <em>(access to green space)</em>:</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#i-green-space-per-capita">4. i) Green Space per Capita</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ii-green-space-accessibility">4. ii) Green Space Accessibility</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#road-network-graph">Road Network Graph</a></li>
 </ul>
 </li>
