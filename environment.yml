@@ -23,6 +23,7 @@ dependencies:
 - pip:
   - triangle==20230923                                 #- python wrapper around Jonathan Richard Shewchuk's at rufat.be/triangle
   - cjio==0.10.1                                       #- python CLI to process and manipulate CityJSON files
+  - cjvalpy
   - overpass==0.7
   - openlocationcode==1.0.1                            #- google 'plus codes' at https://github.com/google/open-location-code
   - manifold3d

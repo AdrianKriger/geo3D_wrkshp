@@ -767,6 +767,12 @@ def doVcBndGeomRd(tris, tri_attr, final_verts_3d, gdf_blds, extent, minz, maxz, 
             "scale": [0.001, 0.001, 0.001], 
             "translate": [x_off, y_off, z_off]
         },
+        "extensions": {
+            "geo3D": {
+                "url": "https://raw.githubusercontent.com/AdrianKriger/cj-geo3D-extension/refs/heads/main/cj-geo3D.ext.json",
+                "version": "0.1"
+            },
+        },
         "metadata": {
             "title": jparams['cjsn_title'],
             "referenceDate": jparams['cjsn_referenceDate'],
@@ -776,49 +782,49 @@ def doVcBndGeomRd(tris, tri_attr, final_verts_3d, gdf_blds, extent, minz, maxz, 
                 float(extent[0]), float(extent[1]), float(minz), 
                 float(extent[2]), float(extent[3]), float(maxz)
             ],
-            "datasetPointOfContact": {
+            "pointOfContact": {
                 "contactName": jparams['cjsn_contactName'],
                 "emailAddress": jparams['cjsn_emailAddress'],
-                "contactType": jparams['cjsn_contactType'],
+                #"contactType": jparams['cjsn_contactType'],
                 "website": jparams['cjsn_website']
-            },
-            # '+metadata-extended' is GONE. Lineage moves to the top level of metadata.
-            "lineage": [
-                {
-                    "featureIDs": ["TINRelief"],
-                    "source": [{
-                        "description": jparams['cjsn_+meta-description'],
-                        "sourceSpatialResolution": jparams['cjsn_+meta-sourceSpatialResolution'],
-                        "sourceReferenceSystem": jparams['cjsn_+meta-sourceReferenceSystem'],
-                        "sourceCitation": jparams['cjsn_+meta-sourceCitation'],
-                    }],
-                    "processStep": {
-                        "description": "Processing of raster DEM using geo3D workflow",
-                        "processor": {
-                            "contactName": jparams['cjsn_contactName'],
-                            "contactType": jparams['cjsn_contactType'],
-                            "website": jparams['cjsn_website']
-                        }
-                    }
-                },
-                {
-                    "featureIDs": ["Building"],
-                    "source": [{
-                        "description": "OpenStreetMap contributors",
-                        "sourceReferenceSystem": "urn:ogc:def:crs:EPSG::4326",
-                        "sourceCitation": "https://www.openstreetmap.org",
-                    }],
-                    "processStep": {
-                        "description": "Processing of building vector contributions using geo3D workflow",
-                        "processor": {
-                            "contactName": jparams['cjsn_contactName'],
-                            "contactType": jparams['cjsn_contactType'],
-                            "website": "https://github.com/AdrianKriger/geo3D"
-                        }
-                    }
-                }
-            ]
+            }
         },
+        # '+metadata-extended' is GONE. custom geo3D CityJSON extension to accomodate lineage and provenance metadata.
+        "+geo3d-lineage": [  # <-- At the root level (matches extraRootProperties)
+        {
+            "featureIDs": ["TINRelief"],
+            "source": [{
+                "description": jparams['cjsn_+meta-description'],
+                "sourceSpatialResolution": jparams['cjsn_+meta-sourceSpatialResolution'],
+                "sourceReferenceSystem": jparams['cjsn_+meta-sourceReferenceSystem'],
+                "sourceCitation": jparams['cjsn_+meta-sourceCitation'],
+            }],
+            "processStep": {
+                "description": "Processing of raster DEM using geo3D workflow",
+                "processor": {
+                    "contactName": jparams['cjsn_contactName'],
+                    "contactType": jparams['cjsn_contactType'],
+                    "website": jparams['cjsn_website']
+                }
+            }
+        },
+        {
+            "featureIDs": ["Building"],
+            "source": [{
+                "description": "OpenStreetMap contributors",
+                "sourceReferenceSystem": "urn:ogc:def:crs:EPSG::4326",
+                "sourceCitation": "https://www.openstreetmap.org",
+            }],
+            "processStep": {
+                "description": "Processing of building vector contributions using geo3D workflow",
+                "processor": {
+                    "contactName": jparams['cjsn_contactName'],
+                    "contactType": jparams['cjsn_contactType'],
+                    "website": "https://github.com/AdrianKriger/geo3D"
+                }
+            }
+        }
+    ],
         "CityObjects": {},
         "vertices": []
     }
@@ -880,7 +886,7 @@ def doVcBndGeomRd(tris, tri_attr, final_verts_3d, gdf_blds, extent, minz, maxz, 
     
     cm['CityObjects']['terrain01'] = {
         'type': 'TINRelief',
-        'geometry': [{'type': 'CompositeSurface', 'lod': 1, 'boundaries': t_boundaries}]
+        'geometry': [{'type': 'CompositeSurface', 'lod': "1", 'boundaries': t_boundaries}]
     }
 
     # --- 3. BUILDINGS ---
@@ -962,7 +968,7 @@ def doVcBndGeomRd(tris, tri_attr, final_verts_3d, gdf_blds, extent, minz, maxz, 
         cm['CityObjects'][final_id] = {
             'type': 'Building', 
             'attributes': final_attrs,
-            'geometry': [{'type': 'Solid', 'lod': 1, 'boundaries': [surfaces]}]
+            'geometry': [{'type': 'Solid', 'lod': "1", 'boundaries': [surfaces]}]
         }
   
     return cm

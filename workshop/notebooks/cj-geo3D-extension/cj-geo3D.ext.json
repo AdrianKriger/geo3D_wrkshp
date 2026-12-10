@@ -1,0 +1,52 @@
+{
+  "type": "CityJSONExtension",
+  "name": "geo3D",
+  "url": "https://raw.githubusercontent.com/AdrianKriger/cj-geo3D-extension/refs/heads/main/cj-geo3D.ext.json",
+  "version": "0.1",
+  "versionCityJSON": "2.0",
+  "description": "Dataset lineage and provenance metadata for geo3D city models.",
+  "extraRootProperties": {
+    "+geo3d-lineage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "featureIDs": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "source": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "description": { "type": "string" },
+                "sourceSpatialResolution": { "type": "string" },
+                "sourceReferenceSystem": { "type": "string" },
+                "sourceCitation": { "type": "string" }
+              }
+            }
+          },
+          "processStep": {
+            "type": "object",
+            "properties": {
+              "description": { "type": "string" },
+              "processor": {
+                "type": "object",
+                "properties": {
+                  "contactName": { "type": "string" },
+                  "contactType": { "type": "string" },
+                  "website": { "type": "string", "format": "uri" }
+                }
+              }
+            }
+          }
+        },
+        "required": ["featureIDs", "source", "processStep"]
+      }
+    }
+  },
+  "extraAttributes": {},
+  "extraCityObjects": {},
+  "extraSemanticSurfaces": {}
+}

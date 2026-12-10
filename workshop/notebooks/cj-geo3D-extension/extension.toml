@@ -1,0 +1,9 @@
+[extension]
+name = "geo3D"
+version = "0.1"
+versionCityJSON = "2.0"
+url = "https://raw.githubusercontent.com/AdrianKriger/cj-geo3D-extension/refs/heads/main/cj-geo3D.ext.json"
+description = "Dataset lineage and provenance metadata for geo3D city models"
+keywords = ["geography", "sustainable development", "education"]
+license = "MIT"
+authors = ["Adrian Kriger"]
