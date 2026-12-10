@@ -485,7 +485,6 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">jparams</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s1">&#39;wStock_param.json&#39;</span><span class="p">))</span>       
 <span class="c1">#jparams = json.load(open(&#39;sRiver_param25m.json&#39;))       </span>
 <span class="c1">#jparams = json.load(open(&#39;saao_param.json&#39;))  </span>
-<span class="c1">#jparams = json.load(open(&#39;mamre_param.json&#39;))  </span>
 </pre></div>
 </div>
 </div>
@@ -538,7 +537,7 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.196418
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.333811
 </pre></div>
 </div>
 <div class="output text_html"><div>
@@ -572,10 +571,10 @@ document.write(`
     <tr>
       <th>0</th>
       <td>place</td>
-      <td>MULTIPOLYGON (((18.4771301 -33.9269071, 18.476...</td>
-      <td>Salt River</td>
-      <td>2034284</td>
-      <td>"wikidata"=&gt;"Q2383969"</td>
+      <td>MULTIPOLYGON (((18.4407807 -33.9286635, 18.440...</td>
+      <td>Woodstock</td>
+      <td>2034285</td>
+      <td>"wikidata"=&gt;"Q3644460"</td>
       <td>suburb</td>
       <td>boundary</td>
     </tr>
@@ -634,7 +633,7 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.702861
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.672348
 </pre></div>
 </div>
 </div>
@@ -670,7 +669,6 @@ document.write(`
       <th>craft</th>
       <th>geometry</th>
       <th>historic</th>
-      <th>landuse</th>
       <th>leisure</th>
       <th>man_made</th>
       <th>name</th>
@@ -688,18 +686,17 @@ document.write(`
     <tr>
       <th>0</th>
       <td>None</td>
-      <td>office</td>
+      <td>school</td>
       <td>None</td>
-      <td>MULTIPOLYGON (((18.4723433 -33.9288948, 18.472...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.4390374 -33.9341504, 18.439...</td>
       <td>None</td>
       <td>None</td>
-      <td>Western Cape Metrorail - Infrastructure Building</td>
       <td>None</td>
-      <td>6383946</td>
       <td>None</td>
-      <td>"addr:city"=&gt;"Cape Town","addr:postcode"=&gt;"729...</td>
+      <td>None</td>
+      <td>11029147</td>
+      <td>None</td>
+      <td>"building:levels"=&gt;"2","ref:ZA:emis"=&gt;"1033103...</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
@@ -707,19 +704,18 @@ document.write(`
     </tr>
     <tr>
       <th>1</th>
+      <td>marketplace</td>
+      <td>retail</td>
       <td>None</td>
-      <td>hall</td>
-      <td>None</td>
-      <td>MULTIPOLYGON (((18.4686004 -33.9360187, 18.468...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.4580079 -33.9273091, 18.458...</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
+      <td>The Neighbourgoods Market</td>
       <td>None</td>
-      <td>6691666</td>
+      <td>12227309</td>
       <td>None</td>
-      <td>"addr:housename"=&gt;"Parish Hall"</td>
+      <td>"addr:city"=&gt;"Cape Town","addr:suburb"=&gt;"Woods...</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
@@ -793,37 +789,37 @@ document.write(`
       <th>craft</th>
       <th>geometry</th>
       <th>historic</th>
-      <th>landuse</th>
       <th>leisure</th>
       <th>man_made</th>
       <th>name</th>
       <th>office</th>
+      <th>osm_id</th>
       <th>...</th>
-      <th>construction</th>
-      <th>addr:unit</th>
-      <th>capacity</th>
-      <th>house</th>
-      <th>disused</th>
-      <th>sahra:criterea</th>
-      <th>opening_date</th>
+      <th>studio</th>
+      <th>guest_house</th>
+      <th>abandoned:building</th>
+      <th>motorcycle:rental</th>
+      <th>second_hand</th>
+      <th>drink:coffee</th>
       <th>bus</th>
       <th>network</th>
-      <th>pumping_station</th>
+      <th>opening_date</th>
+      <th>unisex</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th>0</th>
+      <th>1</th>
+      <td>marketplace</td>
+      <td>retail</td>
       <td>None</td>
-      <td>office</td>
-      <td>None</td>
-      <td>MULTIPOLYGON (((18.4723433 -33.9288948, 18.472...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.4580079 -33.9273091, 18.458...</td>
       <td>None</td>
       <td>None</td>
-      <td>Western Cape Metrorail - Infrastructure Building</td>
       <td>None</td>
+      <td>The Neighbourgoods Market</td>
+      <td>None</td>
+      <td>12227309</td>
       <td>...</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -837,17 +833,17 @@ document.write(`
       <td>NaN</td>
     </tr>
     <tr>
-      <th>7</th>
+      <th>2</th>
       <td>None</td>
-      <td>school</td>
+      <td>apartments</td>
       <td>None</td>
-      <td>MULTIPOLYGON (((18.4615816 -33.9317448, 18.461...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.450818 -33.9279241, 18.4508...</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
+      <td>Church  Square</td>
       <td>None</td>
+      <td>12249345</td>
       <td>...</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -862,7 +858,7 @@ document.write(`
     </tr>
   </tbody>
 </table>
-<p>2 rows × 142 columns</p>
+<p>2 rows × 149 columns</p>
 </div></div></div>
 </div>
 <div class="cell docutils container">
@@ -874,7 +870,7 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> 1480 buildings have been harvested from ./data/WoodstockSaltRiverObs.osm.pbf
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> 3801 buildings have been harvested from ./data/WoodstockSaltRiverObs.osm.pbf
 </pre></div>
 </div>
 </div>
@@ -909,37 +905,37 @@ document.write(`
       <th>craft</th>
       <th>geometry</th>
       <th>historic</th>
-      <th>landuse</th>
       <th>leisure</th>
       <th>man_made</th>
       <th>name</th>
       <th>office</th>
+      <th>osm_id</th>
       <th>...</th>
-      <th>construction</th>
-      <th>addr:unit</th>
-      <th>capacity</th>
-      <th>house</th>
-      <th>disused</th>
-      <th>sahra:criterea</th>
-      <th>opening_date</th>
+      <th>studio</th>
+      <th>guest_house</th>
+      <th>abandoned:building</th>
+      <th>motorcycle:rental</th>
+      <th>second_hand</th>
+      <th>drink:coffee</th>
       <th>bus</th>
       <th>network</th>
-      <th>pumping_station</th>
+      <th>opening_date</th>
+      <th>unisex</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th>0</th>
+      <th>1</th>
+      <td>marketplace</td>
+      <td>retail</td>
       <td>None</td>
-      <td>office</td>
-      <td>None</td>
-      <td>MULTIPOLYGON (((18.4723433 -33.9288948, 18.472...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.4580079 -33.9273091, 18.458...</td>
       <td>None</td>
       <td>None</td>
-      <td>Western Cape Metrorail - Infrastructure Building</td>
       <td>None</td>
+      <td>The Neighbourgoods Market</td>
+      <td>None</td>
+      <td>12227309</td>
       <td>...</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -953,17 +949,17 @@ document.write(`
       <td>NaN</td>
     </tr>
     <tr>
-      <th>7</th>
+      <th>2</th>
       <td>None</td>
-      <td>school</td>
+      <td>apartments</td>
       <td>None</td>
-      <td>MULTIPOLYGON (((18.4615816 -33.9317448, 18.461...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.450818 -33.9279241, 18.4508...</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
+      <td>Church  Square</td>
       <td>None</td>
+      <td>12249345</td>
       <td>...</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -978,7 +974,7 @@ document.write(`
     </tr>
   </tbody>
 </table>
-<p>2 rows × 142 columns</p>
+<p>2 rows × 149 columns</p>
 </div></div></div>
 </div>
 <div class="cell docutils container">
@@ -996,7 +992,7 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><span class=" -Color -Color-Bold"> Salt River has </span> 1381 buildings
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><span class=" -Color -Color-Bold"> Woodstock has </span> 3719 buildings
 </pre></div>
 </div>
 </div>
@@ -1032,37 +1028,37 @@ document.write(`
       <th>craft</th>
       <th>geometry</th>
       <th>historic</th>
-      <th>landuse</th>
       <th>leisure</th>
       <th>man_made</th>
       <th>name</th>
       <th>office</th>
+      <th>osm_id</th>
       <th>...</th>
-      <th>construction</th>
-      <th>addr:unit</th>
-      <th>capacity</th>
-      <th>house</th>
-      <th>disused</th>
-      <th>sahra:criterea</th>
-      <th>opening_date</th>
+      <th>studio</th>
+      <th>guest_house</th>
+      <th>abandoned:building</th>
+      <th>motorcycle:rental</th>
+      <th>second_hand</th>
+      <th>drink:coffee</th>
       <th>bus</th>
       <th>network</th>
-      <th>pumping_station</th>
+      <th>opening_date</th>
+      <th>unisex</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th>4582</th>
+      <th>4391</th>
       <td>None</td>
-      <td>yes</td>
+      <td>house</td>
       <td>None</td>
-      <td>MULTIPOLYGON (((18.4637102 -33.9308692, 18.463...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.4466187 -33.9302255, 18.446...</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
+      <td>None</td>
+      <td>1469705776</td>
       <td>...</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -1076,17 +1072,17 @@ document.write(`
       <td>NaN</td>
     </tr>
     <tr>
-      <th>4584</th>
+      <th>4392</th>
       <td>None</td>
-      <td>house</td>
+      <td>garage</td>
       <td>None</td>
-      <td>MULTIPOLYGON (((18.4648883 -33.9308099, 18.464...</td>
-      <td>None</td>
-      <td>None</td>
+      <td>MULTIPOLYGON (((18.4494638 -33.9310154, 18.449...</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
       <td>None</td>
+      <td>None</td>
+      <td>1484822065</td>
       <td>...</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -1101,7 +1097,7 @@ document.write(`
     </tr>
   </tbody>
 </table>
-<p>2 rows × 142 columns</p>
+<p>2 rows × 149 columns</p>
 </div></div></div>
 </div>
 <div class="cell docutils container">
@@ -1306,7 +1302,7 @@ Datum: World Geodetic System 1984 ensemble
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.205007
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.536173
 </pre></div>
 </div>
 </div>
@@ -1357,7 +1353,7 @@ Datum: World Geodetic System 1984 ensemble
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/da94487a799e311ff53abfe35bbf86b7f01d5b644b9c4854ccb09693aa93d540.png" src="../_images/da94487a799e311ff53abfe35bbf86b7f01d5b644b9c4854ccb09693aa93d540.png" />
+<img alt="../_images/c48590756d9e6a4b6acf2127dab21ac787af683caa4a8cfd343ba018a0213bcb.png" src="../_images/c48590756d9e6a4b6acf2127dab21ac787af683caa4a8cfd343ba018a0213bcb.png" />
 </div>
 </div>
 <div class="pst-scrollable-table-container"><table class="table">
@@ -1428,7 +1424,7 @@ Give the OpenStreetMap server <em><strong>at least a day</strong></em> before at
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.001914
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.012845
 </pre></div>
 </div>
 </div>
@@ -1482,9 +1478,9 @@ Give the OpenStreetMap server <em><strong>at least a day</strong></em> before at
   <tbody>
     <tr>
       <th>0</th>
-      <td>6383946</td>
-      <td>Western Cape Metrorail - Infrastructure Buildi...</td>
-      <td>office</td>
+      <td>12227309</td>
+      <td>The Neighbourgoods Market Woodstock Cape Town</td>
+      <td>retail</td>
       <td>1.0</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -1492,24 +1488,24 @@ Give the OpenStreetMap server <em><strong>at least a day</strong></em> before at
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>None</td>
+      <td>marketplace</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>4.1</td>
       <td>0.0</td>
-      <td>4FRW3FCF+946</td>
-      <td>[[(266353.277, 6242850.213), (266357.266, 6242...</td>
-      <td>POLYGON ((266353.277369 6242850.212725, 266357...</td>
+      <td>4FRW3FF5+27C</td>
+      <td>[[(265023.481, 6242993.344), (265021.289, 6242...</td>
+      <td>POLYGON ((265023.481386 6242993.344091, 265021...</td>
     </tr>
     <tr>
       <th>1</th>
-      <td>13328172</td>
-      <td>Cecil Road Primary School</td>
-      <td>school</td>
-      <td>2.0</td>
+      <td>12249345</td>
+      <td>Church  Square 34 Dickson Street 7915 Woodstoc...</td>
+      <td>apartments</td>
+      <td>6.0</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>105</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
@@ -1518,11 +1514,11 @@ Give the OpenStreetMap server <em><strong>at least a day</strong></em> before at
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>6.9</td>
+      <td>18.1</td>
       <td>0.0</td>
-      <td>4FRW3F96+6MG</td>
-      <td>[[(265366.084, 6242509.527), (265364.518, 6242...</td>
-      <td>POLYGON ((265366.083781 6242509.526659, 265364...</td>
+      <td>4FRW3FC2+R5G</td>
+      <td>[[(264360.391, 6242908.633), (264361.062, 6242...</td>
+      <td>POLYGON ((264360.390586 6242908.633245, 264361...</td>
     </tr>
   </tbody>
 </table>
@@ -1572,7 +1568,7 @@ Give the OpenStreetMap server <em><strong>at least a day</strong></em> before at
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.560187
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.191930
 </pre></div>
 </div>
 </div>
@@ -1689,6 +1685,65 @@ Give the OpenStreetMap server <em><strong>at least a day</strong></em> before at
 </table>
 </div>
 <p><sup>* <sub><em><strong>Don’t take my word for it. Test and see for yourself!</strong></em> <code class="docutils literal notranslate"><span class="pre">saao_param.json</span></code> (South African Royal Observatory, Cape Town) will produce a 100% topologically correct <a class="reference external" href="https://www.ogc.org/standard/citygml/">Open Geospatial Consortium (OGC)</a> standard LoD1 3D model that conforms to the <a class="reference external" href="https://www.iso.org/standard/66175.html">ISO 19107 spatial schema for 3D primatives</a> <em>[connecting and planar surfaces, correct orientation of the surfaces and watertight volumes]</em></sub></p>
+<div class="alert alert-block alert-info"><b>We should also validate the schema</b>  
+<br><br>
+Why is it NECESSASARY to validate the CityJSON Schema?
+</div>
+<p>Running schema validation with <code class="docutils literal notranslate"><span class="pre">cjvalpy</span></code> verifies that our output conforms strictly to the <strong>CityJSON 2.0 specification</strong> and the <em><strong>geo3D</strong></em> <strong>extension</strong> (<code class="docutils literal notranslate"><span class="pre">cj-geo3D-extension.ext.json</span></code>) before downstream analysis:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><strong>Interoperability:</strong> Ensures <em><strong>compatibility</strong></em> across GIS viewers, simulation engines (e.g., OpenFOAM, solar modeling), and spatial tools without structural errors.</p></li>
+<li><p><strong>Data &amp; Geometric Integrity:</strong> <em><strong>Catches subtle formatting bugs</strong></em> (such as date/URI formats or LoD types) alongside topological checks like vertex indexing, parent–child consistency, and duplicate/unused vertices.</p></li>
+<li><p><strong>Reproducibility and scientific trust:</strong> Guarantees that custom <code class="docutils literal notranslate"><span class="pre">+geo3d-lineage</span></code> provenance metadata is machine-readable, auditable, and <em><strong>standardized for open science and education</strong></em>.</p></li>
+</ul>
+</div></blockquote>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">cjvalpy</span>
+
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">jparams</span><span class="p">[</span><span class="s1">&#39;cjsn_out&#39;</span><span class="p">],</span> <span class="s1">&#39;r&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">cjsn_str</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;./cj-geo3D-extension/cj-geo3D.ext.json&#39;</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">ext_str</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+
+<span class="n">val</span> <span class="o">=</span> <span class="n">cjvalpy</span><span class="o">.</span><span class="n">CJValidator</span><span class="p">([</span><span class="n">cjsn_str</span><span class="p">,</span> <span class="n">ext_str</span><span class="p">])</span>
+<span class="n">val</span><span class="o">.</span><span class="n">validate</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">val</span><span class="o">.</span><span class="n">get_report</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== json_syntax ===
+ok
+=== schema ===
+ok
+=== extensions ===
+ok
+=== parents_children_consistency ===
+ok
+=== wrong_vertex_index ===
+ok
+=== semantics_arrays ===
+ok
+=== textures ===
+ok
+=== materials ===
+ok
+=== extra_root_properties ===
+ok
+=== duplicate_vertices ===
+ok
+=== unused_vertices ===
+ok
+
+============= SUMMARY =============
+✅ File is valid
+===================================
+</pre></div>
+</div>
+</div>
+</div>
 <div class="alert alert-block alert-warning"><b>NOW</b><br><br>
 <p><em><strong>To understand the value and usefulness of a 3D City Model</strong></em>; parse the result of this Notebook through <a class="reference external" href="https://github.com/AdrianKriger/geo3D/blob/main/CityJSONspatialDataScience.ipynb">CityJSONspatialDataScience.ipynb</a> to workthrough an example of:</p>
 <ul class="simple">
@@ -1720,7 +1775,7 @@ Give the OpenStreetMap server <em><strong>at least a day</strong></em> before at
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:09.755977
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:20.715386
 </pre></div>
 </div>
 </div>

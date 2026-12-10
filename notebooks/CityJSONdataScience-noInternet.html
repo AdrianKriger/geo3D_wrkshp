@@ -537,6 +537,7 @@ b)  quantify <strong>Building Volume per Capita</strong></p>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CityJSON version = 2.0
 EPSG = 32734
 bbox = [ 262912.886 6241099.216 -15.730 265653.173 6244328.732 319.680 ]
+Extensions = [&#39;geo3D&#39;]
 === CityObjects ===
 |-- TINRelief (1)
 |-- Building (3719)
@@ -2642,8 +2643,8 @@ We add features to our home-baked visualization; <em>namely: roads and parks. We
     <span class="n">offline</span><span class="o">=</span><span class="kc">True</span>            <span class="c1"># toggle home-bakery   </span>
 <span class="p">)</span>
     
-<span class="c1">#- uncomment. will open in a new browser window. Jupyter security restrictions prevent opening here. </span>
-<span class="n">webbrowser</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s1">&#39;file://&#39;</span> <span class="o">+</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">realpath</span><span class="p">(</span><span class="n">file</span><span class="p">))</span>
+<span class="c1">#- uncomment. will open in a new browser window. Jupyter security restrictions prevent opening here: Binder. </span>
+<span class="c1">#webbrowser.open(&#39;file://&#39; + os.path.realpath(file))</span>
 </pre></div>
 </div>
 </div>
@@ -3332,6 +3333,12 @@ Datum: World Geodetic System 1984 ensemble
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Total public green space in Woodstock: 110842.17 m²
+<span class=" -Color -Color-Bold">Green Space per Capita</span> in Woodstock: 6.46 m²/person (WHO minimum: 9 m²/person)
+</pre></div>
+</div>
+</div>
 </div>
 </section>
 <section id="ii-green-space-accessibility">
@@ -3383,7 +3390,7 @@ $<span class="math notranslate nohighlight">\(A_i = \sum_{j \in \{d_{ij} \le d_0
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;networkx.classes.graph.Graph at 0x1810b0610&gt;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;networkx.classes.graph.Graph at 0x18151f0d0&gt;
 </pre></div>
 </div>
 </div>
@@ -3589,7 +3596,7 @@ Datum: World Geodetic System 1984 ensemble
     <span class="n">offline</span><span class="o">=</span><span class="kc">True</span>           <span class="c1"># Toggle for Full Bakery mode   </span>
 <span class="p">)</span>
     
-<span class="c1">#- will open in a new browser window. Jupyter security restrictions prevent opening in binder. </span>
+<span class="c1">#- will open in a new browser window. Jupyter security restrictions prevent opening in Binder. </span>
 <span class="c1">#webbrowser.open(&#39;file://&#39; + os.path.realpath(file))</span>
 </pre></div>
 </div>
@@ -3607,6 +3614,11 @@ Datum: World Geodetic System 1984 ensemble
 <span class="n">pct_pop_access</span> <span class="o">=</span> <span class="nb">round</span><span class="p">((</span><span class="n">pop_with_access</span> <span class="o">/</span> <span class="n">gdf_blds</span><span class="p">[</span><span class="s1">&#39;pop&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">*</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\033</span><span class="s2">[1mPopulation within </span><span class="si">{</span><span class="n">cutoff</span><span class="si">}</span><span class="s2">m walkable green space</span><span class="se">\033</span><span class="s2">[0m: </span><span class="si">{</span><span class="n">pct_pop_access</span><span class="si">}</span><span class="s2">%&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><span class=" -Color -Color-Bold">Population within 800m walkable green space</span>: 99.58%
 </pre></div>
 </div>
 </div>

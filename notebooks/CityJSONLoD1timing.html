@@ -193,6 +193,7 @@
 
 
 
+
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">LoD1 caveats</span></p>
 <ul class="current nav bd-sidenav">
@@ -530,6 +531,50 @@ document.write(`
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>boundary</th>
+      <th>name</th>
+      <th>place</th>
+      <th>type</th>
+      <th>wikidata</th>
+      <th>geometry</th>
+      <th>osm_id</th>
+      <th>osm_type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>place</td>
+      <td>Salt River</td>
+      <td>suburb</td>
+      <td>boundary</td>
+      <td>Q2383969</td>
+      <td>POLYGON ((18.4575251 -33.9411991, 18.4591488 -...</td>
+      <td>2034284</td>
+      <td>relation</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
 </div>
 <p><strong>Only harvest what we need from the osm.pbf.</strong></p>
 <div class="cell docutils container">
@@ -566,6 +611,11 @@ document.write(`
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:01.077708
+</pre></div>
+</div>
+</div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -573,6 +623,88 @@ document.write(`
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>amenity</th>
+      <th>building</th>
+      <th>craft</th>
+      <th>geometry</th>
+      <th>historic</th>
+      <th>landuse</th>
+      <th>leisure</th>
+      <th>man_made</th>
+      <th>name</th>
+      <th>office</th>
+      <th>osm_id</th>
+      <th>osm_way_id</th>
+      <th>other_tags</th>
+      <th>shop</th>
+      <th>sport</th>
+      <th>tourism</th>
+      <th>type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>None</td>
+      <td>office</td>
+      <td>None</td>
+      <td>MULTIPOLYGON (((18.4723433 -33.9288948, 18.472...</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>Western Cape Metrorail - Infrastructure Building</td>
+      <td>None</td>
+      <td>6383946</td>
+      <td>None</td>
+      <td>"addr:city"=&gt;"Cape Town","addr:postcode"=&gt;"729...</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>multipolygon</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>None</td>
+      <td>hall</td>
+      <td>None</td>
+      <td>MULTIPOLYGON (((18.4686004 -33.9360187, 18.468...</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>6691666</td>
+      <td>None</td>
+      <td>"addr:housename"=&gt;"Parish Hall"</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>multipolygon</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -614,12 +746,112 @@ document.write(`
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>amenity</th>
+      <th>building</th>
+      <th>craft</th>
+      <th>geometry</th>
+      <th>historic</th>
+      <th>landuse</th>
+      <th>leisure</th>
+      <th>man_made</th>
+      <th>name</th>
+      <th>office</th>
+      <th>...</th>
+      <th>construction</th>
+      <th>addr:unit</th>
+      <th>capacity</th>
+      <th>house</th>
+      <th>disused</th>
+      <th>sahra:criterea</th>
+      <th>opening_date</th>
+      <th>bus</th>
+      <th>network</th>
+      <th>pumping_station</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>None</td>
+      <td>office</td>
+      <td>None</td>
+      <td>MULTIPOLYGON (((18.4723433 -33.9288948, 18.472...</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>Western Cape Metrorail - Infrastructure Building</td>
+      <td>None</td>
+      <td>...</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>None</td>
+      <td>school</td>
+      <td>None</td>
+      <td>MULTIPOLYGON (((18.4615816 -33.9317448, 18.461...</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      <td>...</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table>
+<p>2 rows × 141 columns</p>
+</div></div></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ts</span> <span class="o">=</span> <span class="n">gdf</span><span class="p">[</span><span class="n">gdf</span><span class="p">[</span><span class="s1">&#39;building&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()]</span>
 <span class="c1">#len(ts)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">ts</span><span class="p">),</span> <span class="s2">&quot;buildings have been harvested from&quot;</span><span class="p">,</span> <span class="n">input_pbf</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> 1481 buildings have been harvested from ./data/WoodstockSaltRiverObs.osm.pbf
 </pre></div>
 </div>
 </div>
@@ -647,6 +879,11 @@ document.write(`
 <span class="n">ts</span> <span class="o">=</span> <span class="n">ts</span><span class="p">[</span><span class="n">ts</span><span class="p">[</span><span class="s1">&#39;building:part&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()]</span> <span class="k">if</span> <span class="s1">&#39;building:part&#39;</span> <span class="ow">in</span> <span class="n">ts</span><span class="o">.</span><span class="n">columns</span> <span class="k">else</span> <span class="n">ts</span>
 <span class="c1">#ts = ts.explode()</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n\033</span><span class="s1">[1m&#39;</span><span class="p">,</span> <span class="n">jparams</span><span class="p">[</span><span class="s1">&#39;FocusArea&#39;</span><span class="p">],</span> <span class="s1">&#39;has </span><span class="se">\033</span><span class="s1">[0m&#39;</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">ts</span><span class="p">),</span> <span class="s1">&#39;buildings&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><span class=" -Color -Color-Bold"> Salt River has </span> 1382 buildings
 </pre></div>
 </div>
 </div>
@@ -729,6 +966,11 @@ document.write(`
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>0
+</pre></div>
+</div>
+</div>
 </div>
 <p><strong>prepare to harvest elevation</strong></p>
 <div class="cell docutils container">
@@ -796,6 +1038,11 @@ document.write(`
 
 <span class="n">end</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;runtime:&#39;</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">timedelta</span><span class="p">(</span><span class="n">seconds</span><span class="o">=</span><span class="p">(</span><span class="n">end</span> <span class="o">-</span> <span class="n">start</span><span class="p">))))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.542970
 </pre></div>
 </div>
 </div>
@@ -872,6 +1119,11 @@ document.write(`
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.011695
+</pre></div>
+</div>
+</div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -880,6 +1132,94 @@ document.write(`
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>osm_id</th>
+      <th>address</th>
+      <th>building</th>
+      <th>building:levels</th>
+      <th>building:use</th>
+      <th>building:flats</th>
+      <th>building:units</th>
+      <th>beds</th>
+      <th>rooms</th>
+      <th>residential</th>
+      <th>amenity</th>
+      <th>social_facility</th>
+      <th>operator</th>
+      <th>operator:type</th>
+      <th>building_height</th>
+      <th>min_height</th>
+      <th>plus_code</th>
+      <th>footprint</th>
+      <th>geometry</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>6383946</td>
+      <td>Western Cape Metrorail - Infrastructure Buildi...</td>
+      <td>office</td>
+      <td>1.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>None</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>4.1</td>
+      <td>0.0</td>
+      <td>4FRW3FCF+946</td>
+      <td>[[(266353.277, 6242850.213), (266357.266, 6242...</td>
+      <td>POLYGON ((266353.277369 6242850.212725, 266357...</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>13328172</td>
+      <td>Cecil Road Primary School</td>
+      <td>school</td>
+      <td>2.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>None</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>6.9</td>
+      <td>0.0</td>
+      <td>4FRW3F96+6MG</td>
+      <td>[[(265366.084, 6242509.527), (265364.518, 6242...</td>
+      <td>POLYGON ((265366.083781 6242509.526659, 265364...</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -919,6 +1259,11 @@ document.write(`
 
 <span class="n">end</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;runtime:&#39;</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">timedelta</span><span class="p">(</span><span class="n">seconds</span><span class="o">=</span><span class="p">(</span><span class="n">end</span> <span class="o">-</span> <span class="n">start</span><span class="p">))))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:00.593812
 </pre></div>
 </div>
 </div>
@@ -1014,6 +1359,70 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">Tend</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;runtime:&#39;</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">timedelta</span><span class="p">(</span><span class="n">seconds</span><span class="o">=</span><span class="p">(</span><span class="n">Tend</span> <span class="o">-</span> <span class="n">Tstart</span><span class="p">))))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>runtime: 0:00:58.753792
+</pre></div>
+</div>
+</div>
+</div>
+<div class="alert alert-block alert-info"><b>We should also validate the schema</b>  
+<br><br>
+Why is it NECESSASARY to validate the CityJSON Schema?
+</div>
+<p>Running schema validation with <code class="docutils literal notranslate"><span class="pre">cjvalpy</span></code> verifies that our output conforms strictly to the <strong>CityJSON 2.0 specification</strong> and the <em><strong>geo3D</strong></em> <strong>extension</strong> (<code class="docutils literal notranslate"><span class="pre">cj-geo3D-extension.ext.json</span></code>) before downstream analysis:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><strong>Interoperability:</strong> Ensures <em><strong>compatibility</strong></em> across GIS viewers, simulation engines (e.g., OpenFOAM, solar modeling), and spatial tools without structural errors.</p></li>
+<li><p><strong>Data &amp; Geometric Integrity:</strong> <em><strong>Catches subtle formatting bugs</strong></em> (such as date/URI formats or LoD types) alongside topological checks like vertex indexing, parent–child consistency, and duplicate/unused vertices.</p></li>
+<li><p><strong>Reproducibility and scientific trust:</strong> Guarantees that custom <code class="docutils literal notranslate"><span class="pre">+geo3d-lineage</span></code> provenance metadata is machine-readable, auditable, and <em><strong>standardized for open science and education</strong></em>.</p></li>
+</ul>
+</div></blockquote>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">cjvalpy</span>
+
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">jparams</span><span class="p">[</span><span class="s1">&#39;cjsn_out&#39;</span><span class="p">],</span> <span class="s1">&#39;r&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">cjsn_str</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;./cj-geo3D-extension/cj-geo3D.ext.json&#39;</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">ext_str</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+
+<span class="n">val</span> <span class="o">=</span> <span class="n">cjvalpy</span><span class="o">.</span><span class="n">CJValidator</span><span class="p">([</span><span class="n">cjsn_str</span><span class="p">,</span> <span class="n">ext_str</span><span class="p">])</span>
+<span class="n">val</span><span class="o">.</span><span class="n">validate</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">val</span><span class="o">.</span><span class="n">get_report</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== json_syntax ===
+ok
+=== schema ===
+ok
+=== extensions ===
+ok
+=== parents_children_consistency ===
+ok
+=== wrong_vertex_index ===
+ok
+=== semantics_arrays ===
+ok
+=== textures ===
+ok
+=== materials ===
+ok
+=== extra_root_properties ===
+ok
+=== duplicate_vertices ===
+ok
+=== unused_vertices ===
+ok
+
+============= SUMMARY =============
+✅ File is valid
+===================================
 </pre></div>
 </div>
 </div>
